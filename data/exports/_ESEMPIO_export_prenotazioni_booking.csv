@@ -1,0 +1,13 @@
+Book number,Booked by,Guest name(s),Check-in,Check-out,Booked on,Status,Rooms,Persons,Adults,Children,Price,Commission %,Commission amount,Payment status,Payment method,Remarks,Booker country,Unit type,Duration (nights)
+4102938475,Giulia Rossi,Giulia Rossi,2026-10-02,2026-10-05,2026-08-14 10:22:31,ok,1,2,2,0,345.00 EUR,15,51.75 EUR,Fully paid,Payments by Booking.com,,it,Appartamento con Vista Mare,3
+4102938476,Thomas Müller,Thomas Müller,2026-10-09,2026-10-16,2026-07-01 18:05:12,ok,1,3,2,1,812.50 EUR,15,121.88 EUR,Fully paid,Payments by Booking.com,Arriviamo verso le 21,de,Appartamento con Vista Mare,7
+4102938477,Chloé Dubois,Chloé Dubois,2026-10-20,2026-10-22,2026-10-01 09:40:00,cancelled_by_guest,1,2,2,0,230.00 EUR,15,0.00 EUR,,Carta di credito,,fr,Appartamento con Vista Mare,2
+4102938478,James Smith,James Smith,2026-10-23,2026-10-26,2026-09-12 21:15:44,ok,1,2,2,0,375.00 EUR,15,56.25 EUR,Fully paid,Payments by Booking.com,Anniversario,gb,Appartamento con Vista Mare,3
+4102938479,Marta Colombo,Marta Colombo,2026-11-06,2026-11-08,2026-10-28 12:00:00,ok,1,2,2,0,198.00 EUR,15,29.70 EUR,Paid at property,Contanti,,it,Appartamento con Vista Mare,2
+4102938480,Lukas Fischer,Lukas Fischer,2026-11-20,2026-11-23,2026-11-02 08:31:10,no_show,1,2,2,0,270.00 EUR,15,40.50 EUR,Charged,Carta di credito,,de,Appartamento con Vista Mare,3
+4102938481,Anna Bianchi,Anna Bianchi,2026-12-19,2026-12-23,2026-11-15 16:47:03,ok,1,4,2,2,520.00 EUR,15,78.00 EUR,Fully paid,Payments by Booking.com,Serve una culla,it,Appartamento con Vista Mare,4
+4102938482,Paolo Ferrari,Paolo Ferrari,2026-12-24,2026-12-27,2026-10-30 19:20:55,ok,1,2,2,0,465.00 EUR,15,69.75 EUR,Fully paid,Payments by Booking.com,,it,Appartamento con Vista Mare,3
+4102938483,Sarah Wilson,Sarah Wilson,2026-12-28,2027-01-02,2026-09-05 11:11:11,ok,1,2,2,0,890.00 EUR,15,133.50 EUR,Fully paid,Payments by Booking.com,Capodanno!,us,Appartamento con Vista Mare,5
+4102938484,Jan Novak,Jan Novak,2027-01-15,2027-01-18,2026-12-10 14:02:40,ok,1,2,2,0,264.00 EUR,15,39.60 EUR,Not paid,Paid at property,,cz,Appartamento con Vista Mare,3
+4102938485,Elena García,Elena García,2027-01-20,2027-01-21,2026-12-18 22:30:00,ok,1,1,1,0,85.00 EUR,15,12.75 EUR,Not paid,Payments by Booking.com,,es,Appartamento con Vista Mare,1
+4102938486,Matteo Romano,Matteo Romano,2027-01-23,2027-01-26,2026-12-20 07:55:12,ok,1,2,2,0,285.00 EUR,15,42.75 EUR,Not paid,Payments by Booking.com,,it,Appartamento con Vista Mare,3
